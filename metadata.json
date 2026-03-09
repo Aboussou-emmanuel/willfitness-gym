@@ -1,0 +1,7 @@
+{
+    "name": "Will Fitness - Gym",
+    "description": "Site web multi-pages moderne, performant et optimisé SEO pour la salle de sport Will Fitness. Design sportif, dark mode et expérience membre fluide.",
+    "requestFramePermissions": [
+        "geolocation"
+    ]
+}

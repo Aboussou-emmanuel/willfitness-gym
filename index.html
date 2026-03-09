@@ -1,0 +1,405 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Will Fitness | La Performance Sans Limites</title>
+    <meta name="description" content="Rejoignez Will Fitness, la salle de sport premium pour transformer votre corps et votre esprit. Coaching, programmes personnalisés et équipements de pointe.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  </head>
+  <body class="bg-brand-dark overflow-x-hidden">
+    <!-- Header -->
+    <header id="main-header" class="fixed top-0 left-0 w-full z-50 transition-all duration-300 py-6 px-6 md:px-12">
+      <nav class="max-w-7xl mx-auto flex justify-between items-center">
+        <a href="/" class="text-2xl font-display font-bold text-white flex items-center gap-2">
+          <span class="text-brand-yellow">WILL</span>FITNESS
+        </a>
+        
+        <!-- Desktop Nav -->
+        <ul class="hidden lg:flex gap-8 items-center text-sm font-bold uppercase tracking-widest">
+          <li><a href="/" class="hover:text-brand-yellow transition-colors">Accueil</a></li>
+          <li><a href="/pages/a-propos.html" class="hover:text-brand-yellow transition-colors">À Propos</a></li>
+          <li><a href="/pages/services.html" class="hover:text-brand-yellow transition-colors">Programmes</a></li>
+          <li><a href="/pages/coachs.html" class="hover:text-brand-yellow transition-colors">Coachs</a></li>
+          <li><a href="/pages/tarifs.html" class="hover:text-brand-yellow transition-colors">Tarifs</a></li>
+          <li><a href="/pages/planning.html" class="hover:text-brand-yellow transition-colors">Planning</a></li>
+          <li><a href="/pages/contact.html" class="hover:text-brand-yellow transition-colors">Contact</a></li>
+        </ul>
+
+        <div class="flex items-center gap-4">
+          <button id="mobile-menu-btn" class="lg:hidden text-white">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative h-screen flex items-center justify-center overflow-hidden">
+      <div class="absolute inset-0 z-0">
+        <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=2070&auto=format&fit=crop" alt="Gym Background" class="w-full h-full object-cover opacity-40 scale-105 animate-slow-zoom" referrerPolicy="no-referrer" loading="eager">
+        <div class="absolute inset-0 bg-gradient-to-t from-brand-dark via-transparent to-brand-dark/50"></div>
+      </div>
+      
+      <div class="relative z-10 text-center px-6 max-w-4xl">
+        <span class="inline-block text-brand-yellow font-bold tracking-[0.3em] uppercase mb-4 animate-fade-in">Dépasse tes limites</span>
+        <h1 class="text-5xl md:text-8xl mb-8 leading-none animate-slide-up">Forge ton <span class="text-brand-yellow italic">destin</span> physique</h1>
+        <p class="text-lg md:text-xl text-gray-300 mb-10 max-w-2xl mx-auto animate-fade-in delay-300">
+          Plus qu'une salle de sport, une communauté dédiée à l'excellence. Équipements de pointe, coachs experts et résultats garantis.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center animate-fade-in delay-500">
+          <a href="/pages/tarifs.html" class="btn-primary">Voir nos offres</a>
+          <a href="/pages/services.html" class="btn-outline">Découvrir nos cours</a>
+        </div>
+      </div>
+
+      <div class="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-white/50"><path d="M7 13l5 5 5-5M7 6l5 5 5-5"/></svg>
+      </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="bg-brand-black py-12 border-y border-white/5">
+      <div class="max-w-7xl mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+        <div class="reveal">
+          <div class="text-4xl font-display font-bold text-brand-yellow mb-1" data-target="1500">0</div>
+          <div class="text-xs uppercase tracking-widest text-gray-400">Membres Actifs</div>
+        </div>
+        <div class="reveal">
+          <div class="text-4xl font-display font-bold text-brand-yellow mb-1" data-target="50">0</div>
+          <div class="text-xs uppercase tracking-widest text-gray-400">Coachs Certifiés</div>
+        </div>
+        <div class="reveal">
+          <div class="text-4xl font-display font-bold text-brand-yellow mb-1" data-target="120">0</div>
+          <div class="text-xs uppercase tracking-widest text-gray-400">Cours / Semaine</div>
+        </div>
+        <div class="reveal">
+          <div class="text-4xl font-display font-bold text-brand-yellow mb-1" data-target="98">0</div>
+          <div class="text-xs uppercase tracking-widest text-gray-400">% Satisfaction</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gym Presentation -->
+    <section class="section-padding bg-brand-dark">
+      <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+        <div class="reveal">
+          <span class="text-brand-yellow font-bold tracking-widest uppercase mb-4 block">L'Excellence Premium</span>
+          <h2 class="text-4xl md:text-6xl mb-8 leading-tight">Un espace conçu pour <span class="text-brand-yellow italic">performer</span></h2>
+          <p class="text-gray-300 text-lg mb-6 leading-relaxed">
+            Will Fitness redéfinit les standards du fitness en Côte d'Ivoire. Nous avons créé un environnement où chaque détail est pensé pour votre progression : des équipements de pointe, une acoustique immersive et une atmosphère qui pousse au dépassement.
+          </p>
+          <p class="text-gray-400 mb-10">
+            Que vous soyez un athlète confirmé ou que vous débutiez votre parcours, notre salle vous offre les outils nécessaires pour sculpter le corps dont vous avez toujours rêvé.
+          </p>
+          <div class="flex gap-6">
+            <div class="flex flex-col">
+              <span class="text-2xl font-bold text-brand-yellow">100%</span>
+              <span class="text-[10px] uppercase tracking-widest text-gray-500">Équipement Pro</span>
+            </div>
+            <div class="w-px h-12 bg-white/10"></div>
+            <div class="flex flex-col">
+              <span class="text-2xl font-bold text-brand-yellow">24/7</span>
+              <span class="text-[10px] uppercase tracking-widest text-gray-500">Accès Membres</span>
+            </div>
+          </div>
+        </div>
+        <div class="relative reveal delay-200">
+          <div class="aspect-[4/5] rounded-3xl overflow-hidden border border-white/5">
+            <img src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?q=80&w=1000" alt="Gym Interior" class="w-full h-full object-cover" referrerPolicy="no-referrer" loading="lazy">
+          </div>
+          <div class="absolute -bottom-6 -right-6 bg-brand-yellow p-8 rounded-2xl hidden md:block">
+            <p class="text-brand-black font-bold text-xl uppercase leading-tight">Le meilleur<br>d'Abidjan</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ambitions & Results -->
+    <section class="section-padding bg-brand-black relative overflow-hidden">
+      <div class="absolute top-0 right-0 w-1/2 h-full bg-brand-yellow/5 skew-x-12 translate-x-1/2"></div>
+      <div class="max-w-7xl mx-auto relative z-10">
+        <div class="text-center mb-20 reveal">
+          <h2 class="text-3xl md:text-5xl mb-4">Nos <span class="text-brand-yellow">Ambitions</span></h2>
+          <p class="text-gray-400 max-w-2xl mx-auto">Nous ne nous contentons pas de vous faire transpirer. Nous visons une transformation radicale de votre mode de vie.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+          <div class="reveal group">
+            <div class="text-6xl font-display font-bold text-white/5 mb-[-2rem] group-hover:text-brand-yellow/10 transition-colors">01</div>
+            <h3 class="text-2xl mb-4 relative z-10">Discipline</h3>
+            <p class="text-gray-400 text-sm leading-relaxed">Forger un mental d'acier capable de surmonter tous les obstacles, à la salle comme dans la vie quotidienne.</p>
+          </div>
+          <div class="reveal delay-100 group">
+            <div class="text-6xl font-display font-bold text-white/5 mb-[-2rem] group-hover:text-brand-yellow/10 transition-colors">02</div>
+            <h3 class="text-2xl mb-4 relative z-10">Communauté</h3>
+            <p class="text-gray-400 text-sm leading-relaxed">Créer un réseau d'entraide où chaque membre devient une source d'inspiration pour les autres.</p>
+          </div>
+          <div class="reveal delay-200 group">
+            <div class="text-6xl font-display font-bold text-white/5 mb-[-2rem] group-hover:text-brand-yellow/10 transition-colors">03</div>
+            <h3 class="text-2xl mb-4 relative z-10">Longévité</h3>
+            <p class="text-gray-400 text-sm leading-relaxed">Optimiser votre santé sur le long terme grâce à une approche scientifique de l'entraînement et de la nutrition.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Us / Benefits -->
+    <section class="section-padding bg-brand-dark">
+      <div class="max-w-7xl mx-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
+          <div class="order-2 lg:order-1 reveal">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+              <div class="p-6 bg-brand-black rounded-2xl border border-white/5 hover:border-brand-yellow/30 transition-colors">
+                <div class="w-10 h-10 bg-brand-yellow/10 rounded-lg flex items-center justify-center mb-4">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-brand-yellow"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                </div>
+                <h4 class="text-lg mb-2">Sécurité Totale</h4>
+                <p class="text-xs text-gray-500">Espace surveillé et coachs attentifs à votre posture.</p>
+              </div>
+              <div class="p-6 bg-brand-black rounded-2xl border border-white/5 hover:border-brand-yellow/30 transition-colors">
+                <div class="w-10 h-10 bg-brand-yellow/10 rounded-lg flex items-center justify-center mb-4">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-brand-yellow"><path d="M20.42 4.58a5.4 5.4 0 0 0-7.65 0l-.77.78-.77-.78a5.4 5.4 0 0 0-7.65 0C1.46 6.7 1.33 10.28 4 13l8 8 8-8c2.67-2.72 2.54-6.3.42-8.42z"/></svg>
+                </div>
+                <h4 class="text-lg mb-2">Bien-être</h4>
+                <p class="text-xs text-gray-500">Espace détente et nutrition pour une approche holistique.</p>
+              </div>
+              <div class="p-6 bg-brand-black rounded-2xl border border-white/5 hover:border-brand-yellow/30 transition-colors">
+                <div class="w-10 h-10 bg-brand-yellow/10 rounded-lg flex items-center justify-center mb-4">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-brand-yellow"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                </div>
+                <h4 class="text-lg mb-2">Flexibilité</h4>
+                <p class="text-xs text-gray-500">Large amplitude horaire pour s'adapter à votre agenda.</p>
+              </div>
+              <div class="p-6 bg-brand-black rounded-2xl border border-white/5 hover:border-brand-yellow/30 transition-colors">
+                <div class="w-10 h-10 bg-brand-yellow/10 rounded-lg flex items-center justify-center mb-4">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-brand-yellow"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                </div>
+                <h4 class="text-lg mb-2">Expertise</h4>
+                <p class="text-xs text-gray-500">Les meilleurs coachs certifiés de la région à votre service.</p>
+              </div>
+            </div>
+          </div>
+          <div class="order-1 lg:order-2 reveal delay-200">
+            <h2 class="text-4xl md:text-5xl mb-8">Pourquoi choisir <span class="text-brand-yellow">Will Fitness</span> ?</h2>
+            <p class="text-gray-300 mb-8 leading-relaxed">
+              Nous ne sommes pas juste une salle de sport de plus. Nous sommes le partenaire de votre réussite. Notre approche combine technologie, expertise humaine et passion pour vous offrir une expérience inégalée.
+            </p>
+            <ul class="space-y-4 mb-10">
+              <li class="flex items-center gap-4 text-sm font-bold uppercase tracking-widest">
+                <span class="w-6 h-6 bg-brand-yellow rounded-full flex items-center justify-center text-brand-black">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                </span>
+                Bilan corporel offert à l'inscription
+              </li>
+              <li class="flex items-center gap-4 text-sm font-bold uppercase tracking-widest">
+                <span class="w-6 h-6 bg-brand-yellow rounded-full flex items-center justify-center text-brand-black">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                </span>
+                Programmes personnalisés sur application
+              </li>
+              <li class="flex items-center gap-4 text-sm font-bold uppercase tracking-widest">
+                <span class="w-6 h-6 bg-brand-yellow rounded-full flex items-center justify-center text-brand-black">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                </span>
+                Accès illimité à toutes les zones
+              </li>
+            </ul>
+            <a href="/pages/tarifs.html" class="btn-primary inline-block">Découvrir nos offres</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery / Atmosphere -->
+    <section class="section-padding bg-brand-black overflow-hidden">
+      <div class="max-w-7xl mx-auto">
+        <div class="text-center mb-16 reveal">
+          <h2 class="text-3xl md:text-5xl mb-4">L'Expérience <span class="text-brand-yellow">Visuelle</span></h2>
+          <p class="text-gray-400">Plongez dans l'atmosphère unique de notre salle.</p>
+        </div>
+        
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
+          <div class="aspect-[3/4] rounded-2xl overflow-hidden reveal group border border-white/10">
+            <img src="https://storage.googleapis.com/test-api-studio-image-bucket/1863f770-ac9c-4259-9518-99fff19aa1ba/0.png?v=1" alt="Planning Lundi" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" referrerPolicy="no-referrer" loading="lazy">
+            <div class="absolute inset-0 bg-brand-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+              <span class="text-brand-yellow font-bold uppercase tracking-widest text-xs">Lundi</span>
+            </div>
+          </div>
+          <div class="aspect-[3/4] rounded-2xl overflow-hidden reveal delay-100 group border border-white/10">
+            <img src="https://storage.googleapis.com/test-api-studio-image-bucket/1863f770-ac9c-4259-9518-99fff19aa1ba/1.png?v=1" alt="Planning Mardi" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" referrerPolicy="no-referrer" loading="lazy">
+            <div class="absolute inset-0 bg-brand-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+              <span class="text-brand-yellow font-bold uppercase tracking-widest text-xs">Mardi</span>
+            </div>
+          </div>
+          <div class="aspect-[3/4] rounded-2xl overflow-hidden reveal delay-200 group border border-white/10">
+            <img src="https://storage.googleapis.com/test-api-studio-image-bucket/1863f770-ac9c-4259-9518-99fff19aa1ba/2.png?v=1" alt="Planning Mercredi" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" referrerPolicy="no-referrer" loading="lazy">
+            <div class="absolute inset-0 bg-brand-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+              <span class="text-brand-yellow font-bold uppercase tracking-widest text-xs">Mercredi</span>
+            </div>
+          </div>
+          <div class="aspect-[3/4] rounded-2xl overflow-hidden reveal delay-300 group border border-white/10">
+            <img src="https://storage.googleapis.com/test-api-studio-image-bucket/1863f770-ac9c-4259-9518-99fff19aa1ba/3.png?v=1" alt="Planning Jeudi" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" referrerPolicy="no-referrer" loading="lazy">
+            <div class="absolute inset-0 bg-brand-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+              <span class="text-brand-yellow font-bold uppercase tracking-widest text-xs">Jeudi</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section-padding bg-brand-dark">
+      <div class="max-w-7xl mx-auto">
+        <div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6 reveal">
+          <div class="max-w-xl">
+            <h2 class="text-3xl md:text-5xl mb-4">Ils ont <span class="text-brand-yellow">réussi</span></h2>
+            <p class="text-gray-400">Découvrez les témoignages de ceux qui ont franchi le pas et transformé leur vie avec nous.</p>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- Testimonial 1 -->
+          <div class="bg-brand-black p-8 rounded-3xl border border-white/5 reveal">
+            <div class="flex gap-1 text-brand-yellow mb-6">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+            </div>
+            <p class="text-gray-300 italic mb-8 leading-relaxed">"Will Fitness a changé ma vision du sport. L'ambiance est incroyable et les coachs sont toujours là pour nous pousser. J'ai perdu 12kg en 6 mois !"</p>
+            <div class="flex items-center gap-4">
+              <div class="w-12 h-12 rounded-full bg-brand-yellow/20 flex items-center justify-center font-bold text-brand-yellow">JD</div>
+              <div>
+                <h4 class="text-sm font-bold uppercase tracking-widest">Jean Dupont</h4>
+                <p class="text-[10px] text-gray-500 uppercase tracking-widest">Membre depuis 1 an</p>
+              </div>
+            </div>
+          </div>
+          <!-- Testimonial 2 -->
+          <div class="bg-brand-black p-8 rounded-3xl border border-white/5 reveal delay-100">
+            <div class="flex gap-1 text-brand-yellow mb-6">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+            </div>
+            <p class="text-gray-300 italic mb-8 leading-relaxed">"Le matériel est top niveau. C'est la seule salle à Abidjan où je trouve tout ce dont j'ai besoin pour ma préparation physique."</p>
+            <div class="flex items-center gap-4">
+              <div class="w-12 h-12 rounded-full bg-brand-yellow/20 flex items-center justify-center font-bold text-brand-yellow">MK</div>
+              <div>
+                <h4 class="text-sm font-bold uppercase tracking-widest">Moussa Koné</h4>
+                <p class="text-[10px] text-gray-500 uppercase tracking-widest">Athlète Pro</p>
+              </div>
+            </div>
+          </div>
+          <!-- Testimonial 3 -->
+          <div class="bg-brand-black p-8 rounded-3xl border border-white/5 reveal delay-200">
+            <div class="flex gap-1 text-brand-yellow mb-6">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+            </div>
+            <p class="text-gray-300 italic mb-8 leading-relaxed">"Une équipe à l'écoute et des programmes personnalisés qui marchent vraiment. Je me sens plus en forme que jamais à 45 ans."</p>
+            <div class="flex items-center gap-4">
+              <div class="w-12 h-12 rounded-full bg-brand-yellow/20 flex items-center justify-center font-bold text-brand-yellow">ST</div>
+              <div>
+                <h4 class="text-sm font-bold uppercase tracking-widest">Sarah Traoré</h4>
+                <p class="text-[10px] text-gray-500 uppercase tracking-widest">Membre depuis 2 ans</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section-padding bg-brand-yellow">
+      <div class="max-w-7xl mx-auto text-center reveal">
+        <h2 class="text-4xl md:text-7xl text-brand-black mb-8 leading-none">Prêt à forger ton <span class="italic">nouveau</span> toi ?</h2>
+        <p class="text-brand-black/70 text-lg md:text-xl mb-12 max-w-2xl mx-auto">Rejoignez la communauté Will Fitness dès aujourd'hui et bénéficiez d'une séance d'essai offerte.</p>
+        <div class="flex flex-col sm:flex-row gap-6 justify-center">
+          <a href="/pages/tarifs.html" class="bg-brand-black text-brand-yellow px-10 py-4 rounded-full font-bold uppercase tracking-widest hover:scale-105 transition-transform shadow-2xl">Rejoindre l'élite</a>
+          <a href="/pages/contact.html" class="border-2 border-brand-black text-brand-black px-10 py-4 rounded-full font-bold uppercase tracking-widest hover:bg-brand-black hover:text-brand-yellow transition-all">Nous contacter</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-brand-black pt-20 pb-10 border-t border-white/5">
+      <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-12 mb-20">
+        <div class="col-span-1 md:col-span-1">
+          <a href="/" class="text-2xl font-display font-bold text-white mb-6 block">
+            <span class="text-brand-yellow">WILL</span>FITNESS
+          </a>
+          <p class="text-gray-400 text-sm mb-6">
+            La destination ultime pour ceux qui cherchent à transformer leur vie par le sport. Rejoignez l'élite.
+          </p>
+          <div class="flex gap-4">
+            <a href="#" class="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center hover:bg-brand-yellow hover:border-brand-yellow hover:text-brand-black transition-all">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+            </a>
+            <a href="#" class="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center hover:bg-brand-yellow hover:border-brand-yellow hover:text-brand-black transition-all">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+            </a>
+          </div>
+        </div>
+        
+        <div>
+          <h4 class="text-lg mb-6">Navigation</h4>
+          <ul class="space-y-4 text-sm text-gray-400">
+            <li><a href="/" class="hover:text-white transition-colors">Accueil</a></li>
+            <li><a href="/pages/a-propos.html" class="hover:text-white transition-colors">À Propos</a></li>
+            <li><a href="/pages/services.html" class="hover:text-white transition-colors">Nos Programmes</a></li>
+            <li><a href="/pages/coachs.html" class="hover:text-white transition-colors">Nos Coachs</a></li>
+            <li><a href="/pages/tarifs.html" class="hover:text-white transition-colors">Tarifs</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="text-lg mb-6">Support</h4>
+          <ul class="space-y-4 text-sm text-gray-400">
+            <li><a href="/pages/contact.html" class="hover:text-white transition-colors">Contact</a></li>
+            <li><a href="/pages/planning.html" class="hover:text-white transition-colors">Planning</a></li>
+            <li><a href="#" class="hover:text-white transition-colors">FAQ</a></li>
+            <li><a href="#" class="hover:text-white transition-colors">Mentions Légales</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="text-lg mb-6">Newsletter</h4>
+          <p class="text-sm text-gray-400 mb-4">Recevez nos conseils nutrition et fitness.</p>
+          <form class="flex gap-2">
+            <input type="email" placeholder="Votre email" class="bg-brand-dark border border-white/10 rounded-lg px-4 py-2 text-sm w-full focus:outline-none focus:border-brand-yellow">
+            <button class="bg-brand-yellow text-brand-black p-2 rounded-lg hover:bg-yellow-500 transition-colors">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+            </button>
+          </form>
+        </div>
+      </div>
+
+      <div class="max-w-7xl mx-auto px-6 pt-10 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-gray-500 uppercase tracking-widest">
+        <p>&copy; 2024 Will Fitness. Tous droits réservés.</p>
+        <p>Design by <span class="text-white">Premium Dev</span></p>
+      </div>
+    </footer>
+
+    <!-- Floating Buttons -->
+    <div class="fixed bottom-8 right-8 flex flex-col gap-4 z-40">
+      <a href="https://wa.me/22500000000" target="_blank" class="w-14 h-14 bg-green-500 rounded-full flex items-center justify-center shadow-lg hover:scale-110 transition-transform">
+        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-white"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 1 1-7.6-14.1 8.38 8.38 0 0 1 3.8.9L22 2Z"></path></svg>
+      </a>
+      <button id="back-to-top" class="w-14 h-14 bg-brand-yellow text-brand-black rounded-full flex items-center justify-center shadow-lg hover:scale-110 transition-transform opacity-0 pointer-events-none">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m18 15-6-6-6 6"></path></svg>
+      </button>
+    </div>
+
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
